@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+body {
+      margin: 0;
+      padding: 0;
+      background-image: url(R.jpg);
+      background-repeat: no-repeat;
+      background-size: cover;
+    }
+.button {
+      position: absolute;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      padding: 10px 20px;
+      font-size: 15px;
+      cursor: pointer;
+      transition: all .5s;
+    }
+ .button:hover {
+      background:linear-gradient(yellow,green);
+      border-radius: 10px;
+      box-shadow: 2px 2px 10px black;
+      text-align: center;
+    }
+.A {
+    font-size: 50px;
+    color: aqua;
+    font-family: 'Times New Roman', Times, serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15rem;
+}
+
+.B {
+    animation: bounceFade 3s ease-in-out infinite;
+}
+
+@keyframes bounceFade {
+    0% {
+        opacity: 0;
+        transform: translateY(0);
+    }
+    50% {
+        opacity: 1;
+        transform: translateY(-50px);
+    }
+    100% {
+        opacity: 0;
+        transform: translateY(0);
+    }
+}
+
+.bbb  {
+  border-radius: 50%;
+  width: 500px;
+  height: 500px;
+   display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+.ccc {
+    font-size: 50px;
+    color: aqua;
+    font-family: 'Times New Roman', Times, serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15rem;
+}
+.k{
+    position: absolute;
+    left: 50%;
+    animation: bounceFade 3s ease-in-out infinite;
+    animation-delay: 1.5s;
+    }
+  .zz{
+  border-radius: 50%;
+  width: 500px;
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  position: absolute;
+  right: 70%;
+}
+.ccc {
+    margin-top: 200px;
+}
+    </style>
+</head>
+<body>
+    <div class="s" style="text-align:left; margin-top: 20px;">
+        <a href="INDEX.html"><button class="button">go to home</button></a><br>
+        <hr>
+    </div>
+<div class="A">
+  <h3 class="B">Hi everyone, I'm Daniel<br>I'm a video editor</h3>
+  <img src="s.jpg" alt="Daniel's photo" class="bbb" width="500" height="500">
+</div>
+<div class="ccc">
+    <h3 class="k">Hi everyone, I'm Daniel<br>I'm a video editor</h3>
+  <img src="s.jpg" alt="Daniel's photo" class="zz" width="500" height="500">
+</div>
+
+
+
+</body>
+</html>
